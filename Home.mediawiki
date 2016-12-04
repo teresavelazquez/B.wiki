@@ -1,0 +1,12 @@
+                                                  
+                                     
+                                           * * Programación De La Cancha* * 
+
+
+ lo primero que se hace se crea un nuevo proyecto se se coloca el nombre y  luego se crean las clases que son:
+* La Principal
+* Cancha
+* Pelota
+* Raqueta
+
+
