@@ -15,6 +15,12 @@ como se ve a continuacion
 		import javax.swing.JFrame;
 		
 		public class Principal {
+
+
+
+
+
+
 		
 			public static void main(String[] args) throws InterruptedException {
 				// TODO Auto-generated method stub
@@ -110,8 +116,8 @@ como se ve a continuacion
 
 public class Pelota {
 	
-	int x = 0;
-	int y = 0;
+	int x = 5;
+	int y = 5;
 	
 	int xa = 1;
 	int ya = 1;
@@ -175,6 +181,9 @@ public class Pelota {
 5) Y por ultimo se le cambia lo que es el color.
 6)se corre y se le guardan los cambios.
 y de esta manera es lo que es programación en java y se realiza en NetBeans.
+
+
+
 
 
 
